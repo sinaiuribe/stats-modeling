@@ -1,4 +1,4 @@
-# Statistical Modeling
+# Statistical Modelling
 ## Introduction
 This project is for self learning the statistical modelling module at UZH. I will go trough the 13 presented topics and apply each different model to a different dataset which will also be analysed.
 
