@@ -21,6 +21,8 @@ This project is for self learning the statistical modelling module at UZH. I wil
 Day 0: Setting README, agenda and topics
 Day 1: Setting clean_data.py and file structure
 Day 2: Finishing clean_data.py and setting R studio script
+Day 3: Starting clustering.R model
+Day 4: Working through the model 1, setting README for model
 
 ## Authors and acknowledgment
 Sinai Uribe, antoniojoansinai.uribemiranda@uzh.ch
