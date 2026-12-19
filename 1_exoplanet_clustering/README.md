@@ -14,5 +14,5 @@
     - Clustering with the other variables
     - Using clusterin methods HC (Complete, Single, Ward), k-means, model based
     - Outputing different cluster classification
-- 4. Retrieving data from NASA to know classification and compare with different clustering results
+- 4. Checking best cluster quality
 
